@@ -1,0 +1,1 @@
+[Wiki](https://github.com/JonasNilson/idle_master_extended.wiki.git)
